@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Gabarito local (projeto pronto); as partes entram no repositório conforme as aulas avançam
+gabarito/
+
+# Dados: baixados por baixar_dados.py, não versionar
+data/raw/
+data/processed/
